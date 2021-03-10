@@ -13,5 +13,5 @@
 | 8 | User should be able to modify their content | High | Extends #4|
 | 9 | User should be able to delete their content | High | Extends #4 |
 | 10 | User should be able to View others posts | High | View others content |
-| 11 | User should be able to Like others posts | High | Like others posts |
-| 12 | User should be able to Share others posts | High | Like others posts |
+| 11 | User should be able to Like others posts | High | Include #10 |
+| 12 | User should be able to Share others posts | High | Include #10 |
